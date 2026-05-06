@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GroceryCompare</string>
+    <string name="search_hint">Search grocery items…</string>
+    <string name="compare_prices">Compare Prices</string>
+    <string name="best_price">Best Price</string>
+    <string name="not_available">Not Available</string>
+    <string name="save_amount">Save ₹%1$s</string>
+    <string name="delivery_time">Delivery: %1$s</string>
+</resources>
